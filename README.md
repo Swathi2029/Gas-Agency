@@ -36,3 +36,31 @@ CREATE TABLE booking (
     <a href="booking.html">Book Gas Cylinder</a>
 </body>
 </html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gas Booking</title>
+</head>
+<body>
+
+<h2>Book Cylinder</h2>
+
+<form action="booking.php" method="post">
+
+<input type="text" name="customer_name" placeholder="Customer Name"><br><br>
+
+<select name="cylinder_type">
+<option>Domestic</option>
+<option>Commercial</option>
+</select>
+
+<br><br>
+
+<input type="date" name="booking_date"><br><br>
+
+<button type="submit">Book Now</button>
+
+</form>
+
+</body>
+</html>
